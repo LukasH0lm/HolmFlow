@@ -1,0 +1,8 @@
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.csproj.AssemblyReference.cache
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/rpswa.dswa.cache.json
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.GeneratedMSBuildEditorConfig.editorconfig
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.AssemblyInfoInputs.cache
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.AssemblyInfo.cs
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.csproj.CoreCompileInputs.cache
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.MvcApplicationPartsAssemblyInfo.cs
+/home/lukas/Code/HolmFlow/order-service/obj/Debug/net8.0/OrderService.MvcApplicationPartsAssemblyInfo.cache

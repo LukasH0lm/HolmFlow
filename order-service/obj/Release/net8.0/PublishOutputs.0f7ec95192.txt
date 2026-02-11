@@ -1,0 +1,17 @@
+/home/lukas/Code/LogiFlow/order-service/publish/OrderService
+/home/lukas/Code/LogiFlow/order-service/publish/publish/web.config
+/home/lukas/Code/LogiFlow/order-service/publish/appsettings.Development.json
+/home/lukas/Code/LogiFlow/order-service/publish/appsettings.json
+/home/lukas/Code/LogiFlow/order-service/publish/publish/appsettings.Development.json
+/home/lukas/Code/LogiFlow/order-service/publish/publish/appsettings.json
+/home/lukas/Code/LogiFlow/order-service/publish/publish/OrderService.deps.json
+/home/lukas/Code/LogiFlow/order-service/publish/publish/OrderService.runtimeconfig.json
+/home/lukas/Code/LogiFlow/order-service/publish/publish/OrderService.staticwebassets.endpoints.json
+/home/lukas/Code/LogiFlow/order-service/publish/OrderService.dll
+/home/lukas/Code/LogiFlow/order-service/publish/OrderService.deps.json
+/home/lukas/Code/LogiFlow/order-service/publish/OrderService.runtimeconfig.json
+/home/lukas/Code/LogiFlow/order-service/publish/OrderService.pdb
+/home/lukas/Code/LogiFlow/order-service/publish/Microsoft.OpenApi.dll
+/home/lukas/Code/LogiFlow/order-service/publish/Swashbuckle.AspNetCore.Swagger.dll
+/home/lukas/Code/LogiFlow/order-service/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/lukas/Code/LogiFlow/order-service/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
